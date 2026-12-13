@@ -4,11 +4,15 @@
   "author": "Pranav Mangal",
   "themes": [
     {
-      "name": "VSCode Icons (Dark)",
+      "name": "VSCode Icons (Dark, local CL)",
       "appearance": "dark",
       "directory_icons": {
         "collapsed": "./icons/folder_collapsed.svg",
         "expanded": "./icons/folder_expanded.svg"
+      },
+      "file_suffixes": {
+        "cl": "commonlisp",
+        "lisp": "commonlisp"
       },
       "file_icons": {
         "astro": { "path": "./icons/astro.svg" },
@@ -16,8 +20,10 @@
         "backup": { "path": "./icons/bak.svg" },
         "bun": { "path": "./icons/bun.svg" },
         "c": { "path": "./icons/c.svg" },
+        "cl": { "path": "./icons/Lisp_logo.svg" },
         "code": { "path": "./icons/json.svg" },
         "coffeescript": { "path": "./icons/coffeescript.svg" },
+        "commonlisp": { "path": "./icons/Lisp_logo.svg" },
         "cpp": { "path": "./icons/cpp.svg" },
         "css": { "path": "./icons/css.svg" },
         "dart": { "path": "./icons/dartlang.svg" },
@@ -40,6 +46,7 @@
         "javascript": { "path": "./icons/javascript.svg" },
         "julia": { "path": "./icons/julia.svg" },
         "kotlin": { "path": "./icons/kotlin.svg" },
+        "lisp": { "path": "./icons/Lisp_logo.svg" },
         "log": { "path": "./icons/log.svg" },
         "lua": { "path": "./icons/lua.svg" },
         "nim": { "path": "./icons/nim.svg" },
@@ -70,11 +77,15 @@
       }
     },
     {
-      "name": "VSCode Icons (Light)",
+      "name": "VSCode Icons (Light, local CL)",
       "appearance": "light",
       "directory_icons": {
         "collapsed": "./icons/folder_collapsed.svg",
         "expanded": "./icons/folder_expanded.svg"
+      },
+      "file_suffixes": {
+        "cl": "commonlisp",
+        "lisp": "commonlisp"
       },
       "file_icons": {
         "astro": { "path": "./icons/astro_light.svg" },
@@ -82,8 +93,10 @@
         "backup": { "path": "./icons/bak.svg" },
         "bun": { "path": "./icons/bun.svg" },
         "c": { "path": "./icons/c.svg" },
+        "cl": { "path": "./icons/Lisp_logo.svg" },
         "code": { "path": "./icons/json.svg" },
         "coffeescript": { "path": "./icons/coffeescript_light.svg" },
+        "commonlisp": { "path": "./icons/Lisp_logo.svg" },
         "cpp": { "path": "./icons/cpp.svg" },
         "css": { "path": "./icons/css.svg" },
         "dart": { "path": "./icons/dartlang.svg" },
@@ -106,6 +119,7 @@
         "javascript": { "path": "./icons/javascript.svg" },
         "julia": { "path": "./icons/julia.svg" },
         "kotlin": { "path": "./icons/kotlin.svg" },
+        "lisp": { "path": "./icons/Lisp_logo.svg" },
         "log": { "path": "./icons/log.svg" },
         "lua": { "path": "./icons/lua_light.svg" },
         "nim": { "path": "./icons/nim_light.svg" },

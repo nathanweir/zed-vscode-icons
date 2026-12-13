@@ -1,7 +1,7 @@
-id = "vscode-icons"
-name = "VSCode Icons Theme"
-version = "0.2.0"
+id = "vscode-icons-local-cl"
+name = "VSCode Icons Theme (Local, modified with CL)"
+version = "0.2.1"
 schema_version = 1
 authors = ["Pranav Mangal <pranav.mangal.7@gmail.com>"]
 description = "VSCode icons theme for Zed"
-repository = "https://github.com/pranavmangal/zed-vscode-icons"
+repository = "https://github.com/nathanweir/zed-vscode-icons"
